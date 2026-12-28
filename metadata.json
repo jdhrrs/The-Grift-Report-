@@ -1,0 +1,6 @@
+{
+  "name": "The Grift Watch",
+  "description": "Independent public-record monitor tracking U.S. presidential financial disclosures and publicly attributed blockchain wallets for unusual transfers with real-time alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

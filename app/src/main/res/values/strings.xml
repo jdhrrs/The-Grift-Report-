@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">The Grift Watch</string>
+    <string name="app_tagline">Independent Civic Transparency Monitor</string>
+    <string name="disclaimer_banner">Independent public-record monitor. Not affiliated with, endorsed by, or an official service of the U.S. government.</string>
+    <string name="notification_channel_name">Suspicious Transfer Alerts</string>
+    <string name="notification_channel_desc">Real-time notifications when tracked public wallets exhibit high-value or unusual on-chain activity.</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_wallets">Wallets</string>
+    <string name="nav_disclosures">Stocks</string>
+    <string name="nav_events">Events</string>
+</resources>
